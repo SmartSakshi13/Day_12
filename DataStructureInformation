@@ -1,0 +1,25 @@
+A data structure is a way to store , origanize and manage data so we can:
+	1. Acces is easily
+	2. Modify it efficiently
+	3. Process it correctly
+
+e.g 
+LiDAR -> List of Distance
+IMU -> Dictionary of Values
+Map -> Matrix(2D list)
+Robot States -> Class + dictionary
+
+=====================================================================================================================
+				Python Built-in Data Structure Overview
+=====================================================================================================================
+
+python gives us :
+	
+	Structure	ordered		Mutable		use Case
+	
+	list		Y		Y		Sequence of items
+	tuple		Y		N		Fixed Data
+	set		N		Y		Unique Values
+	dict		N		Y		key-value data
+
+=====================================================================================================================
